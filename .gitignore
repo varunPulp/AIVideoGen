@@ -1,5 +1,6 @@
 .venv/
 .env
+backend/.env.example
 .agent-pids.json
 __pycache__/
 *.py[cod]
@@ -15,3 +16,7 @@ onetake/
 !backend/data/.gitkeep
 !backend/output_videos/.gitkeep
 !backend/brand_assets/.gitkeep
+backend/.env.example
+/backend
+backend/.env.example
+backend/.env.example
