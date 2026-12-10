@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[
+  {"id":"brand","type":"string","label":"Brand","default":"SOLAR ROOFTOP"},
+  {"id":"headline","type":"string","label":"Headline","default":"Power, in a better light."},
+  {"id":"subline","type":"string","label":"Subline","default":"Bifacial solar, designed for modern Indian homes."},
+  {"id":"accent","type":"color","label":"Sun accent","default":"#f6b83f"},
+  {"id":"ink","type":"color","label":"Ink","default":"#10233f"},
+  {"id":"roof","type":"color","label":"Roof","default":"#f7f9fc"},
+  {"id":"endHold","type":"number","label":"End hold","default":1.9,"min":0,"max":5,"step":0.1,"group":"Timing"}
+]'>
+<head>
+<meta charset="utf-8">
+<title>Solar Rooftop Launch Film</title>
+<script src="vendor/gsap.min.js"></script>
+<style>
+  @font-face { font-family: "Noto Sans SC"; src: url("assets/fonts/NotoSansSC-500.woff") format("woff"); font-weight: 500; }
+  @font-face { font-family: "Noto Sans SC"; src: url("assets/fonts/NotoSansSC-900.woff") format("woff"); font-weight: 900; }
+  html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #10233f; }
+  #film { position: relative; width: 100%; height: 100%; overflow: hidden; color: var(--ink); font-family: "Noto Sans SC", sans-serif; background: #dff2ff; }
+  .sky { position: absolute; inset: 0; background: linear-gradient(180deg, #80c9f3 0%, #dff4ff 58%, #f6d99a 100%); }
+  .evening { position: absolute; inset: 0; background: linear-gradient(180deg, #1b2b59 0%, #8c4d5e 55%, #f0a65c 100%); opacity: 0; mix-blend-mode: multiply; }
+  .sun { position: absolute; width: 250px; height: 250px; border-radius: 50%; right: 180px; top: 100px; background: radial-gradient(circle, #fff8cb 0 22%, var(--accent) 45%, #f6b83f00 72%); filter: blur(2px); opacity: .95; }
+  .flare { position: absolute; width: 900px; height: 420px; right: -80px; top: 40px; background: linear-gradient(135deg, #fff8cb88, transparent 55%); transform: rotate(-18deg); filter: blur(16px); opacity: 0; }
+  .world { position: absolute; inset: 0; transform-origin: 50% 60%; }
+  .roof { position: absolute; left: -8%; right: -8%; bottom: -22%; height: 64%; background: linear-gradient(145deg, #ffffff 0%, var(--roof) 54%, #cbd6e2 100%); transform: perspective(900px) rotateX(55deg) rotateZ(-4deg); box-shadow: 0 -25px 60px #64748b55; }
+  .roof-edge { position: absolute; left: -8%; right: -8%; bottom: 15%; height: 18px; background: #a7b7c8; transform: rotate(-4deg); box-shadow: 0 16px 35px #10233f33; }
+  .panel-group { position: absolute; left: 22%; bottom: 21%; width: 56%; height: 45%; transform: perspective(900px) rotateX(53deg) rotateZ(-4deg); display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .panel { position: relative; border: 7px solid #182b55; border-radius: 4px; background: linear-gradient(145deg, #163d7c, #071a42 70%); box-shadow: inset 0 0 0 2px #5aa9e655, 0 15px 22px #0b1b3d44; opacity: .16; transform: translateY(18px) scale(.95); }
+  .panel::after { content: ""; position: absolute; inset: 8px; background: repeating-linear-gradient(90deg, #73bde633 0 2px, transparent 2px 42px), repeating-linear-gradient(0deg, #73bde633 0 2px, transparent 2px 34px); }
+  .label { position: absolute; left: 110px; top: 92px; color: #10233f; font-size: 24px; letter-spacing: 8px; font-weight: 700; opacity: 0; }
+  .headline { position: absolute; left: 105px; top: 145px; color: #10233f; font-size: 78px; line-height: 1.02; letter-spacing: -3px; font-weight: 800; max-width: 760px; opacity: 0; transform: translateY(25px); }
+  .subline { position: absolute; left: 110px; top: 338px; color: #17345d; font-size: 28px; max-width: 620px; opacity: 0; transform: translateY(15px); }
+  .spec { position: absolute; right: 110px; bottom: 90px; padding: 16px 20px; border-left: 4px solid var(--accent); color: #17345d; background: #ffffffbb; font-size: 20px; letter-spacing: 1px; opacity: 0; }
+  .bill { position: absolute; right: 115px; top: 120px; width: 360px; padding: 24px 28px; border-radius: 12px; color: #10233f; background: #ffffffdd; box-shadow: 0 18px 40px #10233f33; opacity: 0; transform: translateY(22px) rotate(2deg); }
+  .bill small { display: block; letter-spacing: 2px; font-size: 14px; opacity: .6; }
+  .bill strong { display: block; margin: 12px 0 4px; font-size: 32px; }
+  .bill .trend { height: 42px; margin-top: 14px; border-bottom: 4px solid #35a66f; background: linear-gradient(155deg, transparent 46%, #35a66f 47% 53%, transparent 54%); }
+  .bill .caption { display: block; margin-top: 12px; color: #237a52; font-size: 18px; font-weight: 700; }
+  .end { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; opacity: 0; color: #ffffff; background: #10233f; }
+  .end h2 { font-size: 76px; margin: 0 0 20px; letter-spacing: -2px; }
+  .end p { margin: 0; font-size: 25px; color: #c9def5; }
+  .end b { color: var(--accent); }
+</style>
+</head>
+<body>
+<div id="film" data-composition-id="solar-film" data-width="1920" data-height="1080">
+  <audio id="om-sound" src="assets/sound.wav" data-start="0" data-duration="10" data-track-index="8" data-volume="1"></audio>
+  <div class="sky"></div>
+  <div class="evening" data-om-id="evening-shift"></div>
+  <div class="sun" data-om-id="sun"></div>
+  <div class="flare" data-om-id="flare"></div>
+  <div class="world" data-om-id="rooftop-world">
+    <div class="roof" data-om-id="white-roof"></div>
+    <div class="roof-edge"></div>
+    <div class="panel-group" data-om-id="solar-panel-array">
+      <div class="panel"></div><div class="panel"></div><div class="panel"></div><div class="panel"></div>
+      <div class="panel"></div><div class="panel"></div><div class="panel"></div><div class="panel"></div>
+    </div>
+  </div>
+  <div class="label" data-om-id="brand" data-var-text="brand">SOLAR ROOFTOP</div>
+  <div class="headline" data-om-id="headline" data-var-text="headline">Power, in a better light.</div>
+  <div class="subline" data-om-id="subline" data-var-text="subline">Bifacial solar, designed for modern Indian homes.</div>
+  <div class="spec" data-om-id="spec">DARK-BLUE · FRAMELESS · BIFACIAL</div>
+  <div class="bill" data-om-id="bill-visual"><small>MONTHLY GRID IMPORT</small><strong>Solar working for you</strong><div class="trend"></div><span class="caption">Lower grid dependence</span></div>
+  <section class="end" data-om-id="end-card"><div><h2>Make the roof<br><b>work harder.</b></h2><p>Clean energy, considered design.</p></div></section>
+</div>
+<script>
+  const V = OM.vars();
+  const tl = gsap.timeline({ paused: true, defaults: { ease: 'power3.out' } });
+  tl.addLabel('scene:hero', 0)
+    .fromTo('.world', { scale: 1.01, y: 60 }, { scale: 1.22, y: -34, duration: 4.2, ease: 'power2.inOut' }, 0)
+    .fromTo('.sun', { scale: .62, opacity: .35, x: 80 }, { scale: 1.18, opacity: 1, x: -35, duration: 3.2, ease: 'power2.out' }, 0)
+    .fromTo('.flare', { opacity: 0, x: 150, scale: .8 }, { opacity: .82, x: -75, scale: 1.25, duration: 1.5, ease: 'power2.out' }, .3)
+    .to('.flare', { opacity: .15, x: 70, duration: 2.1 }, 1.8)
+    .to('.panel', { opacity: 1, y: 0, scale: 1, duration: .7, stagger: .12, ease: 'back.out(1.25)' }, 1.05)
+    .fromTo('.label', { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: .55 }, .35)
+    .fromTo('.headline', { opacity: 0, y: 25 }, { opacity: 1, y: 0, duration: .75, ease: 'expo.out' }, .55)
+    .fromTo('.subline', { opacity: 0, y: 15 }, { opacity: 1, y: 0, duration: .6 }, 1.15)
+    .fromTo('.spec', { opacity: 0, x: 20 }, { opacity: 1, x: 0, duration: .6 }, 2.35)
+    .addLabel('scene:bill', 3.7)
+    .fromTo('.bill', { opacity: 0, y: 22, rotate: 2 }, { opacity: 1, y: 0, rotate: 0, duration: .7, ease: 'back.out(1.2)' }, 3.7)
+    .to('.bill .trend', { scaleX: 1.08, duration: .8, repeat: 1, yoyo: true, ease: 'sine.inOut' }, 4.2)
+    .addLabel('scene:reveal', 5.25)
+    .to('.headline, .subline, .label, .spec, .bill', { opacity: 0, y: -20, duration: .4 }, 5.25)
+    .to('.evening', { opacity: .72, duration: 1.35, ease: 'power2.inOut' }, 5.25)
+    .to('.world', { scale: 1.24, y: -55, duration: 1.35, ease: 'expo.inOut' }, 5.25)
+    .to('.sun', { scale: .72, x: -260, y: 160, opacity: .72, duration: 1.35, ease: 'power2.inOut' }, 5.25)
+    .addLabel('scene:end', 6.8)
+    .fromTo('.end', { opacity: 0 }, { opacity: 1, duration: .45 }, 6.8)
+    .fromTo('.end h2', { opacity: 0, y: 25, scale: .96 }, { opacity: 1, y: 0, scale: 1, duration: .8, ease: 'expo.out' }, 6.95)
+    .fromTo('.end p', { opacity: 0, y: 15 }, { opacity: 1, y: 0, duration: .55 }, 7.55)
+    .to({}, { duration: V.endHold });
+  if (typeof OM.music === 'function') OM.music({ product: 'hardware', brand: 'Solar Rooftop', drop: 'reveal', ending: 'button', energy: { hero: .62, reveal: 1, end: .25 } });
+  if (false) {
+    OM.sfx('riser', 4.25);
+    OM.sfx('impact', 4.55);
+    OM.sfx('ding', 6.15);
+  }
+  window.__timelines['solar-film'] = tl;
+</script>
+</body>
+</html>

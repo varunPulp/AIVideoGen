@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Video Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="header">
+      <div><p class="eyebrow">LOCAL AI VIDEO STUDIO</p><h1>Create with the engine that fits.</h1><p class="intro">Choose an engine, describe the video in plain language, and watch the local render progress.</p></div>
+      <div class="security">127.0.0.1 only<br /><span>Keys stay on the backend</span></div>
+    </header>
+    <section class="agent-panel card">
+      <div><p class="eyebrow">SMART AGENT</p><h2>Let the agent choose the engine</h2><p class="intro">Describe the result you want. The agent recommends the best available motion engine.</p></div>
+      <textarea id="agent-prompt" rows="3" placeholder="Example: Make a product launch film where one camera continuously moves through the product interface."></textarea>
+      <div class="actions"><button id="agent-recommend" class="secondary">Recommend style</button><button id="agent-generate" class="generate">Create video</button><span id="agent-result" class="status"></span></div>
+    </section>
+    <section class="card output-card"><div class="log-title"><h2>Live generation log</h2><span id="agent-pill" class="status-pill">READY</span></div><div class="logs" id="agent-logs"><div class="log-line">Your generation progress will appear here.</div></div><div class="video-wrap" id="agent-video"><div class="empty-video">Your MP4 will appear here after generation.</div></div></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

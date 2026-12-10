@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "historyId": "c4d689ab-aee3-4caf-8035-e3bf6a680d9d",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\c4d689ab-aee3-4caf-8035-e3bf6a680d9d\\blobs\\97\\97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013"
+    },
+    "CLAUDE.md": {
+      "hash": "97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\c4d689ab-aee3-4caf-8035-e3bf6a680d9d\\blobs\\97\\97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\c4d689ab-aee3-4caf-8035-e3bf6a680d9d\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "bb26a8f483c4b8ed34f95e1a3fd8bd97e06440351dcb1c24c71d2abdbb1a1d15",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\c4d689ab-aee3-4caf-8035-e3bf6a680d9d\\blobs\\bb\\bb26a8f483c4b8ed34f95e1a3fd8bd97e06440351dcb1c24c71d2abdbb1a1d15"
+    },
+    "meta.json": {
+      "hash": "f556c6859311a9ee5528eb9776dd31c2d70b36a7bd87df743c2041035652aed9",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\c4d689ab-aee3-4caf-8035-e3bf6a680d9d\\blobs\\f5\\f556c6859311a9ee5528eb9776dd31c2d70b36a7bd87df743c2041035652aed9"
+    },
+    "package.json": {
+      "hash": "5807f2c51bac4b21613d468125a2b1ea1c2dbbdc191b447158d009233a5b5f06",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\c4d689ab-aee3-4caf-8035-e3bf6a680d9d\\blobs\\58\\5807f2c51bac4b21613d468125a2b1ea1c2dbbdc191b447158d009233a5b5f06"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "3b9abdf2-8b7c-432b-925f-6bd19dcc2ab2"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "3b9abdf2-8b7c-432b-925f-6bd19dcc2ab2",
+        "scope": "project",
+        "report": "C:\\Users\\DELL\\OneDrive - Pulp Strategy Communications Pvt Ltd\\Desktop\\AIVideoGen\\hyperframes_demo\\.hyperframes\\artifacts\\checks\\3b9abdf2-8b7c-432b-925f-6bd19dcc2ab2.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796635031093,
+        "contentHash": "d487ba80611bd19c1e4840d06fa66ca2cbf7f2632d918d50b22b9c6a638f0d68",
+        "revision": null,
+        "inputFingerprint": "7accf722171a852ce6a58b08ef084f4496261834c7ad3351116672d60ddecf8d",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "c77e3cd4-4e8c-494d-9d9a-82ad1f19b9fa",
+      "completedAt": 1796635288855,
+      "output": "C:\\Users\\DELL\\OneDrive - Pulp Strategy Communications Pvt Ltd\\Desktop\\AIVideoGen\\hyperframes_demo\\out\\hyperframes-demo.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

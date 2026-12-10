@@ -1,0 +1,4 @@
+# Install when internet access is available:
+fastapi
+uvicorn
+google-genai

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920, height=1080" />
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+  <style>
+    :root { --ground:#08131f; --ink:#f4fbf7; --muted:#a8bbb3; --accent:#65e6aa; --card:#122738; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html, body { width:1920px; height:1080px; overflow:hidden; background:var(--ground); }
+    #root { position:relative; width:100%; height:100%; overflow:hidden; color:var(--ink); font-family:Inter,Arial,sans-serif; background:radial-gradient(circle at 80% 12%,#18543e 0,transparent 35%),var(--ground); }
+    .grid { position:absolute; inset:0; opacity:.17; background-image:linear-gradient(#b6f4d51c 1px,transparent 1px),linear-gradient(90deg,#b6f4d51c 1px,transparent 1px); background-size:72px 72px; transform:perspective(900px) rotateX(58deg) scale(1.5); transform-origin:center bottom; }
+    .orb { position:absolute; width:620px; height:620px; right:-170px; top:-260px; border-radius:50%; background:radial-gradient(circle,#65e6aa66 0,transparent 68%); filter:blur(10px); }
+    .topline { position:absolute; z-index:6; left:100px; top:75px; color:var(--accent); font-size:18px; letter-spacing:6px; font-weight:700; }
+    .hero { position:absolute; z-index:3; left:100px; top:155px; width:1120px; }
+    .hero h1 { font-size:90px; line-height:1.02; letter-spacing:-4px; font-weight:900; }
+    .hero p { color:var(--muted); font-size:30px; line-height:1.25; margin-top:34px; max-width:880px; }
+    .badge { position:absolute; z-index:6; right:110px; bottom:110px; border:1px solid #65e6aa77; border-radius:99px; padding:14px 22px; color:var(--accent); letter-spacing:2px; font-size:16px; }
+    .progress { position:absolute; z-index:6; left:100px; right:100px; bottom:62px; height:4px; background:#1b3548; transform-origin:left; }
+    .progress i { display:block; height:100%; width:100%; background:var(--accent); transform-origin:left; transform:scaleX(0); }
+    .scene { position:absolute; left:100px; right:100px; top:110px; bottom:110px; display:flex; flex-direction:column; justify-content:center; opacity:0; }
+    .scene .number { color:var(--accent); font-size:20px; font-weight:800; letter-spacing:5px; }
+    .scene h2 { font-size:70px; line-height:1.04; margin-top:20px; max-width:1250px; }
+    .scene .visual { margin-top:34px; max-width:1100px; padding:26px 30px; border-left:5px solid var(--accent); background:var(--card); color:#d4e4dc; font-size:30px; line-height:1.25; }
+    .scene .narration { margin-top:22px; max-width:1040px; color:var(--muted); font-size:22px; }
+    .end { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; text-align:center; background:#102d27; opacity:0; }
+    .end h2 { font-size:82px; line-height:1.03; }
+    .end p { margin-top:25px; color:#b7d8c9; font-size:28px; }
+    .end b { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="main" data-start="0" data-duration="5" data-width="1920" data-height="1080">
+    <div class="grid"></div><div class="orb"></div>
+    <div class="topline clip" data-start="0" data-duration="5"><span class="topline-inner"></span></div>
+    <div class="hero clip" data-start="0" data-duration="2.2"><div class="hero-inner"><h1></h1><p></p></div></div>
+    <div class="badge clip" data-start="0" data-duration="2.2"><span class="badge-inner"></span></div>
+    <div class="progress clip" data-start="0" data-duration="5"><i></i></div>
+    <div class="scene clip" data-start="2.200" data-duration="0.325" data-track-index="1"><div class="scene-inner"><div class="number">SCENE 01</div><h2 class="visual-text"></h2><div class="visual narration-text"></div><div class="narration">A clear moment that moves the story forward.</div></div><script>document.currentScript.previousElementSibling.querySelector(".visual-text").textContent="Clean title animation with modern graphics.";document.currentScript.previousElementSibling.querySelector(".narration-text").textContent="Let us quickly understand Create a creative 5-second EV versus petrol cars comparison video.";</script></div>
+<div class="scene clip" data-start="2.525" data-duration="0.325" data-track-index="1"><div class="scene-inner"><div class="number">SCENE 02</div><h2 class="visual-text"></h2><div class="visual narration-text"></div><div class="narration">A clear moment that moves the story forward.</div></div><script>document.currentScript.previousElementSibling.querySelector(".visual-text").textContent="Simple animated explanation with icons.";document.currentScript.previousElementSibling.querySelector(".narration-text").textContent="The first important idea is the basic meaning of Create a creative 5-second EV versus petrol cars comparison video.";</script></div>
+<div class="scene clip" data-start="2.850" data-duration="0.325" data-track-index="1"><div class="scene-inner"><div class="number">SCENE 03</div><h2 class="visual-text"></h2><div class="visual narration-text"></div><div class="narration">A clear moment that moves the story forward.</div></div><script>document.currentScript.previousElementSibling.querySelector(".visual-text").textContent="Person demonstrating the idea in a bright workspace.";document.currentScript.previousElementSibling.querySelector(".narration-text").textContent="The second idea is how Create a creative 5-second EV versus petrol cars comparison video can help in everyday life.";</script></div>
+<div class="scene clip" data-start="3.175" data-duration="0.325" data-track-index="1"><div class="scene-inner"><div class="number">SCENE 04</div><h2 class="visual-text"></h2><div class="visual narration-text"></div><div class="narration">A clear moment that moves the story forward.</div></div><script>document.currentScript.previousElementSibling.querySelector(".visual-text").textContent="Confident person taking action with an optimistic camera move.";document.currentScript.previousElementSibling.querySelector(".narration-text").textContent="The final idea is to start with one small practical step.";</script></div>
+    <div class="end clip" data-start="3.500" data-duration="1.500"><div class="end-inner"><h2>Make the idea<br><b>impossible to miss.</b></h2><p></p></div></div>
+  </div>
+  <script>
+    const DATA = {"topic": "Create a creative 5-second EV versus petrol cars comparison video", "title": "3 Simple Ideas About Create a creative 5-second EV versus petrol cars comparison video", "hook": "What if understanding Create a creative 5-second EV versus petrol cars comparison video could become simple in 30 seconds?", "scenes": [{"number": 1, "narration": "Let us quickly understand Create a creative 5-second EV versus petrol cars comparison video.", "visual": "Clean title animation with modern graphics.", "duration_seconds": 5}, {"number": 2, "narration": "The first important idea is the basic meaning of Create a creative 5-second EV versus petrol cars comparison video.", "visual": "Simple animated explanation with icons.", "duration_seconds": 8}, {"number": 3, "narration": "The second idea is how Create a creative 5-second EV versus petrol cars comparison video can help in everyday life.", "visual": "Person demonstrating the idea in a bright workspace.", "duration_seconds": 8}, {"number": 4, "narration": "The final idea is to start with one small practical step.", "visual": "Confident person taking action with an optimistic camera move.", "duration_seconds": 6}], "call_to_action": "Follow for more simple explanations about Create a creative 5-second EV versus petrol cars comparison video."};
+    const root = document.querySelector('#root');
+    document.querySelector('.topline-inner').textContent = DATA.topic.toUpperCase().slice(0, 48);
+    document.querySelector('.hero h1').textContent = DATA.title;
+    document.querySelector('.hero p').textContent = DATA.hook;
+    document.querySelector('.badge-inner').textContent = `${DATA.scenes.length} SCENES · CREATIVE VIDEO`;
+    document.querySelector('.end p').textContent = DATA.call_to_action;
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('.orb', { scale: .7, opacity: .25 }, { scale: 1.15, opacity: 1, duration: 1.5, ease: 'power3.out' }, 0)
+      .fromTo('.grid', { y: 80, opacity: 0 }, { y: 0, opacity: .17, duration: 1.2 }, 0)
+      .fromTo('.topline-inner', { y: -18, opacity: 0 }, { y: 0, opacity: 1, duration: .5 }, .2)
+      .fromTo('.hero-inner', { y: 35, opacity: 0 }, { y: 0, opacity: 1, duration: .8, ease: 'expo.out' }, .4)
+      .fromTo('.badge-inner', { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: .5 }, 1.2)
+      .fromTo('.progress i', { scaleX: 0 }, { scaleX: 1, duration: Math.max(1, Number(root.dataset.duration) - .5) }, .4);
+    const sceneElements = [...document.querySelectorAll('.scene')];
+    sceneElements.forEach((element, index) => {
+      const start = Number(element.dataset.start);
+      const end = start + Number(element.dataset.duration);
+      tl.to('.hero-inner, .badge-inner', { opacity: 0, y: -24, duration: .3 }, start)
+        .fromTo(element, { x: 90, opacity: 0 }, { x: 0, opacity: 1, duration: .55, ease: 'expo.out' }, start + .2)
+        .fromTo(element.querySelector('.scene-inner'), { y: 22 }, { y: 0, duration: .5 }, start + .2)
+        .to(element, { x: -35, opacity: 0, duration: .35 }, Math.max(start + .8, end - .35));
+    });
+    const endStart = Number(document.querySelector('.end').dataset.start);
+    tl.fromTo('.end', { opacity: 0 }, { opacity: 1, duration: .45 }, endStart)
+      .fromTo('.end-inner', { y: 28, scale: .97, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: .7, ease: 'expo.out' }, endStart + .12);
+    window.__timelines['main'] = tl;
+  </script>
+</body>
+</html>

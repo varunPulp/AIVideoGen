@@ -1,0 +1,17 @@
+.venv/
+.env
+.agent-pids.json
+__pycache__/
+*.py[cod]
+
+# Local application data
+backend/data/*
+backend/output_videos/*
+backend/brand_assets/*
+engine_sandboxes/
+onetake/
+
+# Keep the folder structure without committing private/generated files
+!backend/data/.gitkeep
+!backend/output_videos/.gitkeep
+!backend/brand_assets/.gitkeep

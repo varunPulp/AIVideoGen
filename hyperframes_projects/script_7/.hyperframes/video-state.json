@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "historyId": "4dce178d-0647-4b18-8fe9-7135d48aa5ea",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "hyperframes.json": {
+      "hash": "2430f1a2ad2982d0067885488a4c89e21ad1d7c83b115ba8f1b20acc88dfaea8",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\4dce178d-0647-4b18-8fe9-7135d48aa5ea\\blobs\\24\\2430f1a2ad2982d0067885488a4c89e21ad1d7c83b115ba8f1b20acc88dfaea8"
+    },
+    "index.html": {
+      "hash": "84a6dd5f4837164790150dc5c8c76c02cc107c6f30e895ab3315c1720f9b607c",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\4dce178d-0647-4b18-8fe9-7135d48aa5ea\\blobs\\84\\84a6dd5f4837164790150dc5c8c76c02cc107c6f30e895ab3315c1720f9b607c"
+    },
+    "meta.json": {
+      "hash": "f2e44a1842563cc2fcb78cd5dd8d683380aa9289e04c4c890211b852e2242e4d",
+      "content": "C:\\Users\\DELL\\.cache\\hyperframes\\history\\4dce178d-0647-4b18-8fe9-7135d48aa5ea\\blobs\\f2\\f2e44a1842563cc2fcb78cd5dd8d683380aa9289e04c4c890211b852e2242e4d"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "c46e8dd4-b535-44bc-96f8-0e194c44734b"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "c46e8dd4-b535-44bc-96f8-0e194c44734b",
+        "scope": "project",
+        "report": "C:\\Users\\DELL\\OneDrive - Pulp Strategy Communications Pvt Ltd\\Desktop\\AIVideoGen\\hyperframes_projects\\script_7\\.hyperframes\\artifacts\\checks\\c46e8dd4-b535-44bc-96f8-0e194c44734b.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796636619607,
+        "contentHash": "2df5b4bcad37f455c5a77a603417bbca3a510f3e6d25668f1facacd555d9a8cb",
+        "revision": null,
+        "inputFingerprint": "90b063452a0989ec43c5ae1d09d8a855a336cc097b8736c7fa6c2f522356d145",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "8f3d25b0-fbf5-4df4-a11d-d9e3ef3cb62a",
+      "completedAt": 1796636647281,
+      "output": "C:\\Users\\DELL\\OneDrive - Pulp Strategy Communications Pvt Ltd\\Desktop\\AIVideoGen\\backend\\output_videos\\hyperframes_script_7.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}
